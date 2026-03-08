@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.openclaw.ai)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:openclawlab.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:markaicode.com)",
+      "WebFetch(domain:aimlapi.com)",
+      "WebFetch(domain:eastondev.com)"
+    ]
+  }
+}

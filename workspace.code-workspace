@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "agent"
+		},
+		{
+			"path": "backtest"
+		},
+		{
+			"path": "config"
+		},
+		{
+			"path": "data"
+		},
+		{
+			"path": "execution"
+		},
+		{
+			"path": "strategy"
+		}
+	]
+}
